@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Frontend
+nagar-legal-ai-frontend/node_modules/
+nagar-legal-ai-frontend/dist/
+
+# Database
+data/chroma_db/
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
